@@ -220,11 +220,7 @@
         "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJvYXN3aXNvbnloaWF0cHJmYWV5Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODI2OTU1OTAsImV4cCI6MjA5ODI3MTU5MH0.HljE7u4bug46OTPVYmzKKlshX0U9Uw2fGm4yns06Rfc";
       const BASE = "https://roaswisonyhiatprfaey.supabase.co/functions/v1";
       const root = document.getElementById("root");
-      const esc = (s) =>
-        (s || "").replace(
-          /[&<>"]/g,
-          (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c],
-        );
+      const esc=s=>(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
       async function load() {
         if (!TOKEN) {
